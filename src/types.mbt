@@ -1,9 +1,10 @@
 ///|
+#derive(Debug, Eq)
 pub(all) enum OptionType {
   StringOpt
   BoolOpt
   IntOpt
-} derive(Debug, Eq)
+}
 
 ///|
 pub impl Show for OptionType with fn output(self, logger) {
@@ -15,6 +16,7 @@ pub impl Show for OptionType with fn output(self, logger) {
 }
 
 ///|
+#derive(Debug)
 pub(all) struct OptionDef {
   name : String
   type_ : OptionType
@@ -22,7 +24,7 @@ pub(all) struct OptionDef {
   description : String
   required : Bool
   default_value : String?
-} derive(Debug)
+}
 
 ///|
 pub(all) struct PositionalDef {
